@@ -1,0 +1,1 @@
+# munzur-bilim-rehberi-gizlilik
